@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#152e3b"/><stop offset=".68" stop-color="#287d83"/><stop offset="1" stop-color="#a1bb9c"/></linearGradient>
+    <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#d4f4cf" stop-opacity=".34"/><stop offset="1" stop-color="#d4f4cf" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="480" height="280" fill="url(#sky)"/>
+  <circle cx="114" cy="78" r="44" fill="#d2e8c1" opacity=".78"/>
+  <path d="m110 112 57 168H57z" fill="url(#beam)"/>
+  <path d="M0 171h38v-44h32v61h19V93h39v75h26v-42h34v70h29v-98h41v97h22v-54h34v72h21v-91h43v105h31v-59h31v112H0z" fill="#183640"/>
+  <path d="M0 217h50v-31h43v44h27v-59h36v73h24v-34h47v53h30v-85h43v88h23v-44h45v54h30v-80h39v91h43v-49h39v62H0z" fill="#10232d"/>
+  <g fill="#b9ddbb" opacity=".5">
+    <path d="M48 143h5v10h-5zm51-34h5v10h-5zm52 57h5v10h-5zm61 23h5v10h-5zm60-63h5v10h-5zm63 53h5v10h-5zm57-49h5v10h-5zm51 81h5v10h-5z"/>
+  </g>
+  <path d="M0 254q130-21 245 0t235 1v25H0z" fill="#0b1a22"/>
+</svg>
