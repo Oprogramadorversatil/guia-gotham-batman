@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#352746"/><stop offset=".65" stop-color="#a54e68"/><stop offset="1" stop-color="#edaa72"/></linearGradient>
+    <linearGradient id="fog" x2="0" y2="1"><stop stop-color="#ffd1aa" stop-opacity=".25"/><stop offset="1" stop-color="#ffd1aa" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="480" height="280" fill="url(#sky)"/>
+  <circle cx="367" cy="87" r="34" fill="#ffe1c1" opacity=".8"/>
+  <path d="M0 150 45 150V70h45v80h24V111h39v65h28V81h42v105h30V124h39v61h26V95h42v83h26v-54h39v78h55v78H0Z" fill="#55344d"/>
+  <path d="M0 204h37v-44h46v64h27v-23h40v41h32v-76h43v82h31v-54h42v70h24v-52h50v61h29v-77h38v86h43v-48h38v63H0z" fill="#30263f"/>
+  <path d="M0 235h480v45H0z" fill="#211e31"/>
+  <g fill="#ffd29a" opacity=".65">
+    <path d="M56 96h6v12h-6zm54 45h6v12h-6zm57-38h6v12h-6zm61 74h6v12h-6zm50-31h6v12h-6zm65-51h6v12h-6zm49 85h6v12h-6zm57-36h6v12h-6z"/>
+  </g>
+  <path d="M0 224q115 26 230 1t250 5v22q-129-20-240 2T0 243z" fill="url(#fog)"/>
+</svg>
