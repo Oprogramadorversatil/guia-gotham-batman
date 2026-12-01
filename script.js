@@ -2,6 +2,7 @@ const shows = [
   {
     rank: 1,
     title: "Batman: A Série Animada",
+    image: "batman-serie-animada.jpeg",
     year: "1992–1995",
     studio: "A animação que redefiniu o herói",
     period: "classicos",
@@ -11,6 +12,7 @@ const shows = [
   {
     rank: 2,
     title: "Batman do Futuro",
+    image: "batman-do-futuro.jpeg",
     year: "1999–2001",
     studio: "Um novo protetor para Gotham",
     period: "classicos",
@@ -20,6 +22,7 @@ const shows = [
   {
     rank: 3,
     title: "The New Batman Adventures",
+    image: "the-new-batman-adventures.jpeg",
     year: "1997–1999",
     studio: "A continuação do universo animado",
     period: "classicos",
@@ -29,6 +32,7 @@ const shows = [
   {
     rank: 4,
     title: "Batman: Os Bravos e Destemidos",
+    image: "batman-os-bravos-e-destemidos.jpeg",
     year: "2008–2011",
     studio: "Aventura e ação em quadrinhos",
     period: "modernos",
@@ -38,6 +42,7 @@ const shows = [
   {
     rank: 5,
     title: "The Batman",
+    image: "the-batman.jpeg",
     year: "2004–2008",
     studio: "Uma releitura cheia de energia",
     period: "modernos",
@@ -47,6 +52,7 @@ const shows = [
   {
     rank: 6,
     title: "Batman: Cruzado Encapuzado",
+    image: "batman-cruzado-encapuzado.jpeg",
     year: "2024–presente",
     studio: "Noir e mistério em Gotham",
     period: "modernos",
@@ -56,6 +62,7 @@ const shows = [
   {
     rank: 7,
     title: "Harley Quinn",
+    image: "harley-quinn.jpeg",
     year: "2019–presente",
     studio: "Gotham por outro ponto de vista",
     period: "modernos",
@@ -65,6 +72,7 @@ const shows = [
   {
     rank: 8,
     title: "Liga da Justiça Sem Limites",
+    image: "liga-da-justica-sem-limites.jpeg",
     year: "2004–2006",
     studio: "O Batman ao lado da Liga",
     period: "classicos",
@@ -74,6 +82,7 @@ const shows = [
   {
     rank: 9,
     title: "Beware the Batman",
+    image: "beware-the-batman.jpeg",
     year: "2013–2014",
     studio: "Uma Gotham feita em CGI",
     period: "modernos",
@@ -83,6 +92,7 @@ const shows = [
   {
     rank: 10,
     title: "Super Amigos",
+    image: "super-amigos.jpeg",
     year: "1973–1986",
     studio: "O Batman das manhãs de sábado",
     period: "classicos",
@@ -109,7 +119,7 @@ function renderShows() {
   list.innerHTML = filteredShows.map((show) => `
     <article class="show-card">
       <span class="rank" aria-label="Posição ${show.rank}">${String(show.rank).padStart(2, "0")}</span>
-      <img class="show-art" src="assets/gotham-${(show.rank - 1) % 4 + 1}.svg" alt="" aria-hidden="true" loading="lazy">
+      <img class="show-art" src="imagens/${show.image}" alt="Imagem de ${show.title}" loading="lazy">
       <div class="show-info">
         <h3>${show.title}</h3>
         <span class="show-meta">${show.year} <span aria-hidden="true">·</span> ${show.studio}</span>
