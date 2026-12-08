@@ -31,11 +31,76 @@
         <div class="hero-note"><span class="pulse-dot"></span> UMA LISTA PARA QUEM AMA GOTHAM</div>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <div class="moon"></div>
+        <svg class="signal-sky" viewBox="0 0 760 570" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="signal-beam-fill" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f8eab0" stop-opacity=".02"/>
+              <stop offset=".58" stop-color="#f4d875" stop-opacity=".11"/>
+              <stop offset="1" stop-color="#f4c84a" stop-opacity=".2"/>
+            </linearGradient>
+            <linearGradient id="signal-beam-core" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#fff5c8" stop-opacity="0"/>
+              <stop offset="1" stop-color="#fff2b0" stop-opacity=".12"/>
+            </linearGradient>
+            <radialGradient id="signal-disc-fill">
+              <stop offset="0" stop-color="#fff9dc" stop-opacity=".94"/>
+              <stop offset=".66" stop-color="#f6db85" stop-opacity=".72"/>
+              <stop offset="1" stop-color="#eabf4d" stop-opacity=".34"/>
+            </radialGradient>
+            <filter id="signal-halo-blur" x="-80%" y="-80%" width="260%" height="260%">
+              <feGaussianBlur stdDeviation="15"/>
+            </filter>
+            <filter id="cloud-soft">
+              <feGaussianBlur stdDeviation="4"/>
+            </filter>
+          </defs>
+          <path class="signal-beam signal-beam-wide" d="M556 369 106 54Q319 13 558 67Z" fill="url(#signal-beam-fill)"/>
+          <path class="signal-beam signal-beam-core" d="M556 369 246 58Q365 41 505 76Z" fill="url(#signal-beam-core)"/>
+          <circle class="signal-halo" cx="366" cy="189" r="105" fill="#f3d16b" opacity=".34" filter="url(#signal-halo-blur)"/>
+          <circle class="signal-disc" cx="366" cy="189" r="83" fill="url(#signal-disc-fill)"/>
+          <circle class="signal-ring" cx="366" cy="189" r="89" fill="none" stroke="#fff1bc" stroke-opacity=".62" stroke-width="2"/>
+          <path class="bat-emblem" d="M366 174c-18-17-35-35-55-33 2 14 9 25 21 31-19-2-37-11-52-22-1 19 9 32 28 38 14 4 28 3 42-1l16 27 16-27c14 4 28 5 42 1 19-6 29-19 28-38-15 11-33 20-52 22 12-6 19-17 21-31-20-2-37 16-55 33l-4 4z"/>
+          <g class="signal-clouds signal-clouds-back">
+            <path d="M14 207c35-21 74-18 105-5 24-39 80-42 111-8 38-23 89-11 110 20 29-4 54 8 73 22-41 22-80 17-120 12-55 12-97 7-143-5-48 18-99 14-136-2z"/>
+            <path d="M325 110c36-24 81-18 104-2 28-32 78-31 104 0 39-18 86-3 105 27-48 16-89 12-127 8-46 17-94 10-127-4-24 7-42 3-59-2z"/>
+          </g>
+          <g class="signal-clouds signal-clouds-front">
+            <path d="M-22 270c46-29 92-24 126-8 28-31 68-32 99-2 40-20 78-11 111 11-42 24-82 25-122 17-44 18-98 17-136 1-27 9-56 4-78-7z"/>
+            <path d="M374 247c36-23 78-19 110-2 32-36 81-30 104 3 38-17 82-8 112 18-48 20-87 17-125 9-39 16-87 13-122-1-30 12-58 8-79-3z"/>
+          </g>
+          <g class="signal-stars" fill="#fff2c2">
+            <circle cx="116" cy="118" r="1.5"/><circle cx="202" cy="91" r="1"/><circle cx="555" cy="133" r="1.4"/>
+            <circle cx="632" cy="207" r="1"/><circle cx="92" cy="247" r="1.2"/><circle cx="472" cy="34" r="1"/>
+          </g>
+        </svg>
         <div class="city city-back"></div>
         <div class="city city-front"></div>
         <div class="rooftop"></div>
-        <div class="bat-signal"><span>BAT</span></div>
+        <svg class="signal-projector" viewBox="0 0 760 570">
+          <defs>
+            <linearGradient id="projector-metal" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#55565a"/>
+              <stop offset=".48" stop-color="#24252a"/>
+              <stop offset="1" stop-color="#090a0d"/>
+            </linearGradient>
+            <radialGradient id="projector-lens">
+              <stop offset="0" stop-color="#fff8d8"/>
+              <stop offset=".44" stop-color="#f9de8d"/>
+              <stop offset="1" stop-color="#bb8e32"/>
+            </radialGradient>
+          </defs>
+          <g class="projector-stand" fill="none" stroke="#27282d" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m565 408-28 126m28-126 35 126m-35-126v126" stroke-width="7"/>
+            <path d="M521 537h88m-66-129 23 8 25-12" stroke="#55565a" stroke-width="5"/>
+          </g>
+          <g class="projector-head">
+            <path d="m539 361 27-27 47 15 11 39-32 30-45-18z" fill="url(#projector-metal)" stroke="#77716a" stroke-width="2"/>
+            <path d="m542 359 26-16 20 37-20 29-20-12z" fill="#15161a" stroke="#a08b5b" stroke-width="2"/>
+            <ellipse cx="550" cy="373" rx="8" ry="23" transform="rotate(-29 550 373)" fill="url(#projector-lens)" stroke="#f4d985" stroke-width="3"/>
+            <path d="m574 344 27 9m-19 53 24 5" stroke="#b7a16d" stroke-opacity=".6" stroke-width="2"/>
+            <circle cx="599" cy="376" r="3" fill="#e9c65e"/>
+          </g>
+        </svg>
         <div class="hero-caption">A NOITE<br>PERTENCE A ELE</div>
       </div>
       <div class="hero-index"><span>01</span> / 10</div>
