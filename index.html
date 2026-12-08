@@ -44,7 +44,7 @@
             </linearGradient>
             <radialGradient id="signal-disc-fill">
               <stop offset="0" stop-color="#ffffff"/>
-              <stop offset=".66" stop-color="#ffffff" stop-opacity=".98"/>
+              <stop offset=".72" stop-color="#ffffff" stop-opacity=".98"/>
               <stop offset="1" stop-color="#e5edf8" stop-opacity=".88"/>
             </radialGradient>
             <filter id="signal-halo-blur" x="-80%" y="-80%" width="260%" height="260%">
@@ -118,8 +118,8 @@
       <div class="toolbar">
         <label class="search-box">
           <span class="search-icon" aria-hidden="true">⌕</span>
-          <span class="visually-hidden">Buscar animação</span>
-          <input id="search" type="search" placeholder="Buscar uma animação..." autocomplete="off">
+          <span class="visually-hidden">Buscar por título ou conteúdo</span>
+          <input id="search" type="search" placeholder="Buscar por título ou conteúdo..." autocomplete="off">
           <kbd>/</kbd>
         </label>
         <div class="filters" role="group" aria-label="Filtrar por período">
@@ -132,6 +132,40 @@
       <p class="results-count" id="results-count" aria-live="polite"></p>
       <div class="show-list" id="show-list"></div>
       <p class="empty-state" id="empty-state" hidden>Nenhuma animação encontrada. Tente outro título ou filtro.</p>
+    </section>
+
+    <section class="comments-section" id="comentarios" aria-labelledby="comments-title">
+      <div class="comments-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A COMUNIDADE DE GOTHAM</p>
+        <h2 id="comments-title">BAT-PAPO DA <span>BATCAVERNA</span></h2>
+        <p class="comments-intro">Qual animação marcou sua vida? Compartilhe sua opinião com outros fãs do Batman.</p>
+      </div>
+
+      <form class="comment-form" id="comment-form">
+        <div class="comment-fields">
+          <label class="comment-field">
+            <span>Nome</span>
+            <input id="comment-name" name="name" type="text" maxlength="50" autocomplete="name" placeholder="Como podemos chamar você?" required>
+          </label>
+          <label class="comment-field">
+            <span>Série favorita do ranking <span class="optional-label">(opcional)</span></span>
+            <select id="comment-series" name="series">
+              <option value="">Não quero escolher uma</option>
+            </select>
+          </label>
+          <label class="comment-field comment-field-wide">
+            <span>Comentário</span>
+            <textarea id="comment-text" name="comment" rows="4" maxlength="1000" placeholder="Deixe sua opinião sobre o ranking e as animações..." required></textarea>
+          </label>
+        </div>
+        <div class="comment-form-footer">
+          <p class="comment-privacy">Seu comentário fica salvo apenas neste navegador.</p>
+          <button class="comment-submit" type="submit">ENVIAR COMENTÁRIO <span aria-hidden="true">↗</span></button>
+        </div>
+      </form>
+
+      <p class="comments-status" id="comments-status" role="status" aria-live="polite"></p>
+      <div class="comment-list" id="comment-list" aria-live="polite"></div>
     </section>
 
     <section class="closing-note" aria-label="Nota sobre a lista">
@@ -148,7 +182,7 @@
       <span>Desenvolvido por: <strong>David</strong></span>
       <a href="https://www.linkedin.com/in/sidavidjuan/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
     </div>
-    <span class="footer-copy">FEITO PARA FÃS · 2025</span>
+    <span class="footer-copy">FEITO PARA FÃS · 2027</span>
   </footer>
 </body>
 </html>
