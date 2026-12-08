@@ -2,6 +2,7 @@ const shows = [
   {
     rank: 1,
     title: "Batman: A Série Animada",
+    url: "https://en.wikipedia.org/wiki/Batman:_The_Animated_Series",
     image: "batman-serie-animada.jpeg",
     year: "1992–1995",
     studio: "A animação que redefiniu o herói",
@@ -12,6 +13,7 @@ const shows = [
   {
     rank: 2,
     title: "Batman do Futuro",
+    url: "https://en.wikipedia.org/wiki/Batman_Beyond",
     image: "batman-do-futuro.jpeg",
     year: "1999–2001",
     studio: "Um novo protetor para Gotham",
@@ -22,6 +24,7 @@ const shows = [
   {
     rank: 3,
     title: "The New Batman Adventures",
+    url: "https://en.wikipedia.org/wiki/The_New_Batman_Adventures",
     image: "the-new-batman-adventures.jpeg",
     year: "1997–1999",
     studio: "A continuação do universo animado",
@@ -32,6 +35,7 @@ const shows = [
   {
     rank: 4,
     title: "Batman: Os Bravos e Destemidos",
+    url: "https://en.wikipedia.org/wiki/Batman:_The_Brave_and_the_Bold",
     image: "batman-os-bravos-e-destemidos.jpeg",
     year: "2008–2011",
     studio: "Aventura e ação em quadrinhos",
@@ -42,6 +46,7 @@ const shows = [
   {
     rank: 5,
     title: "The Batman",
+    url: "https://en.wikipedia.org/wiki/The_Batman_(TV_series)",
     image: "the-batman.jpeg",
     year: "2004–2008",
     studio: "Uma releitura cheia de energia",
@@ -52,6 +57,7 @@ const shows = [
   {
     rank: 6,
     title: "Batman: Cruzado Encapuzado",
+    url: "https://en.wikipedia.org/wiki/Batman:_Caped_Crusader",
     image: "batman-cruzado-encapuzado.jpeg",
     year: "2024–presente",
     studio: "Noir e mistério em Gotham",
@@ -62,6 +68,7 @@ const shows = [
   {
     rank: 7,
     title: "Harley Quinn",
+    url: "https://en.wikipedia.org/wiki/Harley_Quinn_(TV_series)",
     image: "harley-quinn.jpeg",
     year: "2019–presente",
     studio: "Gotham por outro ponto de vista",
@@ -72,6 +79,7 @@ const shows = [
   {
     rank: 8,
     title: "Liga da Justiça Sem Limites",
+    url: "https://en.wikipedia.org/wiki/Justice_League_Unlimited",
     image: "liga-da-justica-sem-limites.jpeg",
     year: "2004–2006",
     studio: "O Batman ao lado da Liga",
@@ -82,6 +90,7 @@ const shows = [
   {
     rank: 9,
     title: "Beware the Batman",
+    url: "https://en.wikipedia.org/wiki/Beware_the_Batman",
     image: "beware-the-batman.jpeg",
     year: "2013–2014",
     studio: "Uma Gotham feita em CGI",
@@ -92,6 +101,7 @@ const shows = [
   {
     rank: 10,
     title: "Super Amigos",
+    url: "https://en.wikipedia.org/wiki/Super_Friends",
     image: "super-amigos.jpeg",
     year: "1973–1986",
     studio: "O Batman das manhãs de sábado",
@@ -119,14 +129,16 @@ function renderShows() {
   list.innerHTML = filteredShows.map((show) => `
     <article class="show-card">
       <span class="rank" aria-label="Posição ${show.rank}">${String(show.rank).padStart(2, "0")}</span>
-      <img class="show-art" src="imagens/${show.image}" alt="Imagem de ${show.title}" loading="lazy">
+      <div class="show-art-frame">
+        <img class="show-art" src="imagens/${show.image}" alt="Imagem de ${show.title}" loading="lazy">
+      </div>
       <div class="show-info">
-        <h3>${show.title}</h3>
+        <h3><a href="${show.url}" target="_blank" rel="noopener noreferrer">${show.title}</a></h3>
         <span class="show-meta">${show.year} <span aria-hidden="true">·</span> ${show.studio}</span>
       </div>
       <p class="show-description">${show.description}</p>
       <span class="tag">${show.tag}</span>
-      <span class="card-arrow" aria-hidden="true">↗</span>
+      <a class="card-arrow" href="${show.url}" target="_blank" rel="noopener noreferrer" aria-label="Saiba mais sobre ${show.title} (abre em nova aba)">↗</a>
     </article>
   `).join("");
 
